@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate every figure of paper P5 (connectome) from the evidence bundles.
+"""Regenerate every figure of paper P5 (wirkwit) from the evidence bundles.
 
 Reads only papers/connectome/evidence/ (timestamped truth + curves captures
 of cells 2rf, 3rf, 4, 5, 6) and writes papers/connectome/paper/figures/*.pdf.
@@ -13,7 +13,7 @@ Honesty rules, matching the paper text:
   - evening series is ghost-filtered: curve identities present in fewer than
     60% of a room's captures are registry leftovers, not the room's own
     curves (price-v1 rule), and are dropped;
-  - the connectome plate draws the MEASURED map (curves artifact), never the
+  - the wirkwit plate draws the MEASURED map (curves artifact), never the
     truth channel; truth supplies only clocks (uptime_secs) for x-axes.
 
 Usage: python3 make_figures.py   (matplotlib required; run under uv if needed)
@@ -127,9 +127,9 @@ def series(cell):
     return times, ids, list(ids)
 
 
-# ---------------- Figure: the connectome (measured map) ----------------
+# ---------------- Figure: the wirkwit (measured map) ----------------
 
-def fig_connectome():
+def fig_wirkwit():
     """Figure 1, full page, final shape: the whole measured map above
     (six nodes, ten couplings, blue = measured in full, gray = young),
     with numbered badges on three featured edges; below, THREE large
@@ -237,7 +237,7 @@ def fig_connectome():
         ax.text(x, y, letters[n], ha="center", va="center", fontsize=32,
                 fontweight="bold", color=INK, zorder=7)
 
-    ax.text(11.2, 15.35, "The connectome: the whole measured map of one live system",
+    ax.text(11.2, 15.35, "The wirkwit: the whole measured map of one live system",
             ha="center", fontsize=12.5, color="#222", fontweight="bold")
 
     from matplotlib.lines import Line2D
@@ -247,7 +247,7 @@ def fig_connectome():
     ], loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=2,
         frameon=False, fontsize=12, handlelength=2.4, columnspacing=2.6)
 
-    fig.savefig(os.path.join(OUT, "connectome.pdf"))
+    fig.savefig(os.path.join(OUT, "wirkwit.pdf"))
     plt.close(fig)
 
     # ---- ground truth from the SCENARIO: the world is a DAG of 0.7
@@ -440,8 +440,8 @@ def fig_transfer():
 
 
 if __name__ == "__main__":
-    n, e, p = fig_connectome()
-    print(f"connectome.pdf: {n} nodes, {e} measured couplings (arrows), {p} completed curve panels")
+    n, e, p = fig_wirkwit()
+    print(f"wirkwit.pdf: {n} nodes, {e} measured couplings (arrows), {p} completed curve panels")
     fig_fourkinds(); print("fourkinds.pdf")
     fig_evening();   print("evening.pdf")
     fig_transfer();  print("transfer.pdf")
