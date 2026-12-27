@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Regenerate every figure of paper P5 (wirkwit) from the evidence bundles.
 
-Reads only papers/connectome/evidence/ (timestamped truth + curves captures
-of cells 2rf, 3rf, 4, 5, 6) and writes papers/connectome/paper/figures/*.pdf.
+Reads only papers/wirkwit/evidence/ (timestamped truth + curves captures
+of cells 2rf, 3rf, 4, 5, 6) and writes papers/wirkwit/paper/figures/*.pdf.
 
 Honesty rules, matching the paper text:
   - per-curve bar = max bars_sum over the curve's gaps (the receipt metric);
