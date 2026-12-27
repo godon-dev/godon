@@ -163,10 +163,10 @@ def fig_bracket():
     s.append(f'<text x="16" y="{H-8}" font-size="12" fill="#555">No external keeper appears; the two anchors make the keeper\'s number readable on its own (Section 4).</text>')
     save("bracket.svg", s)
 
-# ------------------------------------------------------------- fig: connectome
-def fig_connectome():
+# ------------------------------------------------------------- fig: wirkwit
+def fig_wirkwit():
     W, H = 940, 340
-    s = svg_open(W, H, "The connectome and the corridor")
+    s = svg_open(W, H, "The wirkwit and the corridor")
     cy = 176
     nodes = [(170, "node 1", "the dial"), (470, "node 3", None), (790, "node 2", "the reading")]
     R = 56
@@ -195,8 +195,8 @@ def fig_connectome():
         s.append(f'<text x="{xm}" y="{cy-94}" font-size="11" fill="#667" text-anchor="middle">measured: response curve and error bar</text>')
     glyph(320); glyph(630)
     s.append(f'<text x="470" y="{cy+72}" font-size="13" fill="#2e7d32" text-anchor="middle">the corridor: one dial, two hops, to the promised reading</text>')
-    s.append(f'<text x="16" y="{H-8}" font-size="12" fill="#555">The connectome: every coupling edge measured (curve and error bar, prior work). The promise steers through it.</text>')
-    save("connectome.svg", s)
+    s.append(f'<text x="16" y="{H-8}" font-size="12" fill="#555">The wirkwit: every coupling edge measured (curve and error bar, prior work). The promise steers through it.</text>')
+    save("wirkwit.svg", s)
 
 # ------------------------------------------------------------- fig: refusal
 def fig_refusal():
@@ -262,4 +262,4 @@ def fig_hold():
     save("hold.svg", s)
 
 if __name__ == "__main__":
-    fig_loop(); fig_connectome(); fig_refusal(); fig_broken_promise(); fig_bracket(); fig_hold()
+    fig_loop(); fig_wirkwit(); fig_refusal(); fig_broken_promise(); fig_bracket(); fig_hold()
