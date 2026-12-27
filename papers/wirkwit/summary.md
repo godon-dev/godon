@@ -1,12 +1,13 @@
-# Paper 5 — "The Connectome — A Living Empirical Causal Model of
-# Changing Substrates" (DRAFT SPEC — title and price ruled 2026-11-20;
-# seals at publication with the full evidence table)
+# Paper 5 — "The Wirkwit — A Living Empirical Causal Model of
+# Changing Substrates" (DRAFT SPEC — price ruled 2026-11-20, title
+# ruled 2026-12-25; seals at publication with the full evidence table)
 
-Status: drafted 2026-11-19 from the records; ruled 2026-11-20 by the
-holder: PRICE IN (both halves; the evening room exists as its cell),
-name `connectome/`, working title "The Connectome — A Living Empirical
-Causal Model of Changing Substrates" (seals at publication, when the
-evidence table is full). Still open: the tender's orientation
+Status: drafted 2026-11-19 from the records; PRICE IN (both halves; the
+evening room exists as its cell), ruled 2026-11-20 by the holder. Name
+`wirkwit/`, working title "The Wirkwit — A Living Empirical Causal
+Model of Changing Substrates" (the paper-word ruled 2026-12-25,
+decisions/2026-12-25-wirkwit-paper-word.md; seals at publication, when
+the evidence table is full). Still open: the tender's orientation
 paragraph (prose-time, gates no room).
 Sealing motions at the bottom. Canonical companions: the P5+N campaign
 workorder (mind-chime sessions/2026-11-10), paper-status.md, and the
@@ -88,7 +89,7 @@ honestly not where it is not."
 
 ## Boundaries to state in print
 
-- CAUSAL SCOPE (settled 2026-11-21, the holder's word): the connectome
+- CAUSAL SCOPE (settled 2026-11-21, the holder's word): the wirkwit
   is a causal model on the three constitutive ingredients — variables
   (dials/readings), directed structure (curves measured by asymmetric
   intervention; measured nulls = absent arrows; sign-flips tracked),
@@ -122,10 +123,11 @@ honestly not where it is not."
    2026-11-06, STILL OPEN (prose-time; gates no room). Standing
    recommendation: it rides P5, cited from P4; a tender paper, if
    ever, opens later with its own receipts.
-3. Directory name and title — RESOLVED 2026-11-20: `connectome/`;
-   working title "The Connectome — A Living Empirical Causal Model of
-   Changing Substrates" (holder's word after deliberation; the plural
-   leans on P1/P3's cited substrate class + the transfer cell; seals
+3. Directory name and title — RESOLVED: `wirkwit/`; working title
+   "The Wirkwit — A Living Empirical Causal Model of Changing
+   Substrates" (holder's word after deliberation; the plural leans on
+   P1/P3's cited substrate class + the transfer cell; the paper-word
+   ruled 2026-12-25, decisions/2026-12-25-wirkwit-paper-word.md; seals
    at publication with the full evidence table).
 
 RESOLVED since drafting: the terminology versions LANDED 2026-11-19
