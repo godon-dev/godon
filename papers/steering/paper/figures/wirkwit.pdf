@@ -9,10 +9,10 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 940 340] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3844 >>
+<< /Length 3838 >>
 stream
 1.000 1.000 1.000 rg 0.00 0.00 940.00 340.00 re f
-BT /F1 17.0 Tf 0.133 0.133 0.133 rg 344.80 310.00 Td (The connectome and the corridor) Tj ET
+BT /F1 17.0 Tf 0.133 0.133 0.133 rg 365.61 310.00 Td (The wirkwit and the corridor) Tj ET
 0.933 0.957 0.984 rg 226.00 164.00 m 226.00 194.93 200.93 220.00 170.00 220.00 c 139.07 220.00 114.00 194.93 114.00 164.00 c 114.00 133.07 139.07 108.00 170.00 108.00 c 200.93 108.00 226.00 133.07 226.00 164.00 c h f
 0.227 0.431 0.647 RG 1.00 w [] 0 d 226.00 164.00 m 226.00 194.93 200.93 220.00 170.00 220.00 c 139.07 220.00 114.00 194.93 114.00 164.00 c 114.00 133.07 139.07 108.00 170.00 108.00 c 200.93 108.00 226.00 133.07 226.00 164.00 c h S
 BT /F1 15.0 Tf 0.133 0.133 0.133 rg 147.06 170.00 Td (node 1) Tj ET
@@ -42,7 +42,7 @@ BT /F1 11.0 Tf 0.400 0.400 0.467 rg 221.57 258.00 Td (measured: response curve a
 0.533 0.600 0.667 RG 1.50 w [3 3] 0 d 600.00 248.00 m 660.00 248.00 l S
 BT /F1 11.0 Tf 0.400 0.400 0.467 rg 531.57 258.00 Td (measured: response curve and error bar) Tj ET
 BT /F1 13.0 Tf 0.180 0.490 0.196 rg 309.23 92.00 Td (the corridor: one dial, two hops, to the promised reading) Tj ET
-BT /F1 12.0 Tf 0.333 0.333 0.333 rg 16.00 8.00 Td (The connectome: every coupling edge measured \(curve and error bar, prior work\). The promise steers through it.) Tj ET
+BT /F1 12.0 Tf 0.333 0.333 0.333 rg 16.00 8.00 Td (The wirkwit: every coupling edge measured \(curve and error bar, prior work\). The promise steers through it.) Tj ET
 endstream
 endobj
 5 0 obj
@@ -55,9 +55,9 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000241 00000 n 
-0000004137 00000 n 
+0000004131 00000 n 
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-4207
+4201
 %%EOF
