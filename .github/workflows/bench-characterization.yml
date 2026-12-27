@@ -512,11 +512,11 @@ jobs:
           true
           kill ${LOKI_PF_PID} 2>/dev/null || true
 
-      - name: Build and Bank Connectome Atlas
+      - name: Build and Bank Wirkwit Atlas
         env:
           KUBECONFIG: /tmp/kind_kubeconfig.yaml
         run: |
-          echo "=== Connectome Atlas (built pre-cleanup, while trial stores live) ==="
+          echo "=== Wirkwit Atlas (built pre-cleanup, while trial stores live) ==="
           kubectl exec deploy/godon-causal -n godon -- wget -qO- --header "Content-Type: application/json" --post-data '{}' http://localhost:8091/build 2>&1 || echo "build POST failed"
           for i in $(seq 1 20); do
             ST=$(kubectl exec deploy/godon-causal -n godon -- wget -qO- http://localhost:8091/build/status 2>/dev/null || true)
